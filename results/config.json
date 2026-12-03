@@ -1,0 +1,29 @@
+{
+  "parameters": {
+    "DB": 0.02,
+    "DI": 0.04,
+    "rB": 0.6,
+    "rA": 0.4,
+    "KB": 1.0,
+    "KA": 1.0,
+    "ka": 0.7,
+    "kd": 0.25,
+    "muB": 0.4,
+    "muA": 0.3,
+    "alpha": 0.5,
+    "KI": 0.3,
+    "delta": 0.4,
+    "gamma": 0.35,
+    "rho": 0.15
+  },
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "steps": 450,
+  "batch": 96,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}
